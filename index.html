@@ -1,0 +1,1303 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>بريق ونقاء | الخطة التسويقية الشاملة لخدمات النظافة بالرياض</title>
+    <link rel="icon" href="https://iili.io/CC2L16l.md.png" type="image/png">
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Cairo Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght=300;400;500;600;700;800;900&display=swap"
+        rel="stylesheet">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        tactical: {
+                            950: '#030712', /* أسود داكن جداً لعمق بصري مذهل */
+                            900: '#080e1a', /* الكحلي المظلم التكتيكي */
+                            800: '#111827', /* كروت الزجاج المظلمة */
+                            700: '#1f2937', /* الحدود المدمجة */
+                            neon: '#f43f5e', /* الأحمر القرمزي الدقيق لعلامة Pinpoint */
+                            neonDark: '#be123c',
+                            amber: '#ff6b00', /* البرتقالي الناري للطوارئ والاستجابة السريعة */
+                            cyan: '#0ea5e9', /* الأزرق السماوي الرقمي للإحداثيات والتقييمات */
+                        }
+                    },
+                    fontFamily: {
+                        cairo: ['Cairo', 'sans-serif'],
+                    },
+                    animation: {
+                        'pulse-slow': 'pulse 4s cubic-bezier(0.4, 0, 0.6, 1) infinite',
+                        'float-slow': 'float 6s ease-in-out infinite',
+                        'radar-sweep': 'radar 5s linear infinite',
+                    },
+                    keyframes: {
+                        float: {
+                            '0%, 100%': { transform: 'translateY(0)' },
+                            '50%': { transform: 'translateY(-12px)' },
+                        },
+                        radar: {
+                            '0%': { transform: 'rotate(0deg)' },
+                            '100%': { transform: 'rotate(360deg)' },
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            font-family: 'Cairo', sans-serif;
+            background-color: #030712;
+            color: #f3f4f6;
+            overflow-x: hidden;
+        }
+
+        /* Ambient Glow Background matching the Pinpoint Crimson Logo */
+        #ambient-glow {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100vw;
+            height: 100vh;
+            pointer-events: none;
+            z-index: 1;
+            background: radial-gradient(circle 600px at var(--x, 50vw) var(--y, 50vh), rgba(244, 63, 94, 0.05), rgba(255, 107, 0, 0.02), transparent 80%);
+            transition: opacity 0.3s ease;
+        }
+
+        /* Glassmorphism Cards with Crimson Border Accent */
+        .tactical-card {
+            background: rgba(11, 14, 26, 0.75);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border: 1px solid rgba(244, 63, 94, 0.1);
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.6);
+            transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+
+        .tactical-card:hover {
+            border-color: rgba(244, 63, 94, 0.35);
+            box-shadow: 0 15px 40px rgba(244, 63, 94, 0.12);
+            transform: translateY(-2px);
+        }
+
+        .border-amber-hover:hover {
+            border-color: rgba(255, 107, 0, 0.35) !important;
+            box-shadow: 0 15px 40px rgba(255, 107, 0, 0.08) !important;
+        }
+
+        /* Confidential text style */
+        .confidential-seal {
+            background: rgba(239, 68, 68, 0.1);
+            border: 1px dashed rgba(239, 68, 68, 0.4);
+            color: #ef4444;
+        }
+
+        /* Styled scrollbar */
+        ::-webkit-scrollbar {
+            width: 6px;
+        }
+
+        ::-webkit-scrollbar-track {
+            background: #030712;
+        }
+
+        ::-webkit-scrollbar-thumb {
+            background: #111827;
+            border-radius: 4px;
+        }
+
+        ::-webkit-scrollbar-thumb:hover {
+            background: #f43f5e;
+        }
+
+        /* Navigation link active styles */
+        .tab-btn.active {
+            background: rgba(244, 63, 94, 0.15);
+            color: #fda4af;
+            border-color: #f43f5e;
+        }
+
+        .tab-content {
+            display: none;
+        }
+
+        .tab-content.active {
+            display: block;
+            animation: fadeIn 0.5s ease-out;
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(10px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+    </style>
+</head>
+
+<body class="antialiased selection:bg-tactical-neon selection:text-white min-h-screen flex flex-col relative">
+
+    <!-- Ambient Glow FX Layer -->
+    <div id="ambient-glow"></div>
+
+    <!-- Header Section -->
+    <header
+        class="sticky top-0 z-50 bg-tactical-950/80 backdrop-blur-xl border-b border-tactical-800/60 px-6 h-20 flex items-center justify-between">
+        <div class="flex items-center gap-4">
+            <!-- Brand Mark -->
+            <a href="https://freeimage.host/i/CC2L16l" target="_blank"
+                class="w-10 h-10 rounded-xl bg-gradient-to-tr from-tactical-neon to-tactical-amber flex items-center justify-center shadow-[0_0_15px_rgba(244,63,94,0.3)] transition-transform hover:scale-105">
+                <img src="https://iili.io/CC2L16l.md.png" alt="Pinpoint Icon" class="w-7 h-7 object-contain">
+            </a>
+            <div>
+                <div class="flex items-center gap-2">
+                    <span id="current-brand-name" class="text-xl font-black text-white tracking-tight">نقاء</span>
+                    <span
+                        class="text-[10px] bg-tactical-neon/10 border border-tactical-neon/30 text-tactical-neon px-2 py-0.5 rounded-full font-bold">طوارئ
+                        النظافة بالرياض</span>
+                </div>
+                <p class="text-[10px] text-slate-400 font-mono">TACTICAL MARKETING REPORT © 2026</p>
+            </div>
+        </div>
+
+        <!-- Desktop Navigation Tabs -->
+        <div class="hidden lg:flex gap-1.5 p-1 bg-tactical-900 rounded-xl border border-tactical-800/80">
+            <button onclick="switchTab('tab-seo')"
+                class="tab-btn active px-4 py-2 rounded-lg text-xs font-bold transition-all border border-transparent flex items-center gap-2">
+                📂 البنية التحتية و SEO
+            </button>
+            <button onclick="switchTab('tab-media')"
+                class="tab-btn px-4 py-2 rounded-lg text-xs font-bold transition-all border border-transparent flex items-center gap-2">
+                📊 التوزيع الإعلاني
+            </button>
+            <button onclick="switchTab('tab-social')"
+                class="tab-btn px-4 py-2 rounded-lg text-xs font-bold transition-all border border-transparent flex items-center gap-2">
+                📱 السوشيال ميديا و المنافسين
+            </button>
+            <button onclick="switchTab('tab-creative')"
+                class="tab-btn px-4 py-2 rounded-lg text-xs font-bold transition-all border border-transparent flex items-center gap-2">
+                🚨 المفهوم الإبداعي الطارئ
+            </button>
+            <button onclick="switchTab('tab-roadmap')"
+                class="tab-btn px-4 py-2 rounded-lg text-xs font-bold transition-all border border-transparent flex items-center gap-2">
+                🚀 خطة العمل والتوسع
+            </button>
+        </div>
+
+        <div class="flex items-center gap-3">
+            <div
+                class="confidential-seal px-3 py-1 rounded-full text-[11px] font-black tracking-widest uppercase flex items-center gap-1.5">
+                <span class="w-2 h-2 rounded-full bg-red-500 animate-pulse"></span>
+                سري ومقيد
+            </div>
+        </div>
+    </header>
+
+    <!-- Interactive Hero Banner -->
+    <section class="relative pt-12 pb-8 px-6 bg-gradient-to-b from-tactical-900/40 to-tactical-950">
+        <div class="max-w-7xl mx-auto">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+
+                <div class="lg:col-span-8 space-y-4">
+                    <div
+                        class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-tactical-neon/10 border border-tactical-neon/30 text-tactical-neon text-xs font-bold">
+                        ⚡ اتجاه تسويقي مبتكر للمنافسة في العاصمة الرياض
+                    </div>
+                    <h1 class="text-4xl md:text-5xl lg:text-6xl font-black text-white leading-tight">
+                        تحويل براند <span id="hero-brand-name"
+                            class="text-transparent bg-clip-text bg-gradient-to-r from-tactical-neon to-tactical-amber">نقاء</span>
+                        إلى <br>
+                        <span
+                            class="text-transparent bg-clip-text bg-gradient-to-r from-tactical-amber to-yellow-400">"مركز
+                            طوارئ العناية بالمنزل"</span> بالرياض
+                    </h1>
+                    <p class="text-slate-400 text-sm md:text-base leading-relaxed max-w-3xl">
+                        بدلاً من تبني صيغة الإعلان التقليدي العقيم والمستهلك، نطلق تجربة خدمات منزلية متنقلة فريدة تدمج
+                        بين "شراسة النظافة الاحترافية" وسرعة "فريق التدخل التكتيكي السريع" لإنقاذ الفرش، الكنب والمنازل
+                        بأحدث المعدات.
+                    </p>
+                </div>
+
+                <!-- Brand Name Interactive Voting -->
+                <div class="lg:col-span-4 tactical-card p-5 rounded-2xl border-tactical-neon/20">
+                    <h3 class="text-sm font-bold text-slate-300 mb-3 flex items-center gap-2">
+                        <span>🎯 اختر اسم البراند المناسب لاعتماده ديناميكياً:</span>
+                    </h3>
+                    <div class="grid grid-cols-2 gap-2" id="name-selector-group">
+                        <button onclick="setBrandName('بريق المنزل')"
+                            class="text-right px-3 py-1.5 text-xs rounded-lg bg-tactical-800/50 hover:bg-tactical-neon/10 border border-tactical-700 hover:border-tactical-neon text-slate-300 transition-all">بريق
+                            المنزل</button>
+                        <button onclick="setBrandName('نظافة بلس')"
+                            class="text-right px-3 py-1.5 text-xs rounded-lg bg-tactical-800/50 hover:bg-tactical-neon/10 border border-tactical-700 hover:border-tactical-neon text-slate-300 transition-all">نظافة
+                            بلس</button>
+                        <button onclick="setBrandName('لمسة نظافة')"
+                            class="text-right px-3 py-1.5 text-xs rounded-lg bg-tactical-800/50 hover:bg-tactical-neon/10 border border-tactical-700 hover:border-tactical-neon text-slate-300 transition-all">لمسة
+                            نظافة</button>
+                        <button onclick="setBrandName('رتّب - Rateb')"
+                            class="text-right px-3 py-1.5 text-xs rounded-lg bg-tactical-800/50 hover:bg-tactical-neon/10 border border-tactical-700 hover:border-tactical-neon text-slate-300 transition-all">رتّب
+                            (Rateb)</button>
+                        <button onclick="setBrandName('نقاء')"
+                            class="text-right px-3 py-1.5 text-xs rounded-lg bg-tactical-neon/10 border border-tactical-neon/50 text-tactical-neon font-bold transition-all">نقاء</button>
+                        <button onclick="setBrandName('رونق')"
+                            class="text-right px-3 py-1.5 text-xs rounded-lg bg-tactical-800/50 hover:bg-tactical-neon/10 border border-tactical-700 hover:border-tactical-neon text-slate-300 transition-all">رونق</button>
+                        <button onclick="setBrandName('Spark Home')"
+                            class="text-right px-3 py-1.5 text-xs rounded-lg bg-tactical-800/50 hover:bg-tactical-neon/10 border border-tactical-700 hover:border-tactical-neon text-slate-300 transition-all col-span-2">Spark
+                            Home</button>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Mobile View Tabs Navigation -->
+    <div
+        class="lg:hidden flex overflow-x-auto px-4 py-3 bg-tactical-900 border-y border-tactical-800 gap-2 no-scrollbar">
+        <button onclick="switchTab('tab-seo')"
+            class="tab-btn active shrink-0 px-4 py-2 rounded-lg text-xs font-bold transition-all">📂 SEO
+            وموقعنا</button>
+        <button onclick="switchTab('tab-media')"
+            class="tab-btn shrink-0 px-4 py-2 rounded-lg text-xs font-bold transition-all">📊 الإعلانات
+            والميزانية</button>
+        <button onclick="switchTab('tab-social')"
+            class="tab-btn shrink-0 px-4 py-2 rounded-lg text-xs font-bold transition-all">📱 السوشيال ميديا</button>
+        <button onclick="switchTab('tab-creative')"
+            class="tab-btn shrink-0 px-4 py-2 rounded-lg text-xs font-bold transition-all">🚨 اتجاه الطوارئ</button>
+        <button onclick="switchTab('tab-roadmap')"
+            class="tab-btn shrink-0 px-4 py-2 rounded-lg text-xs font-bold transition-all">🚀 خطة التنفيذ</button>
+    </div>
+
+    <!-- Main Dynamic Container -->
+    <main class="flex-grow max-w-7xl w-full mx-auto px-6 py-8 relative z-10">
+
+        <!-- TAB 1: SEO Blueprint & Website Setup -->
+        <section id="tab-seo" class="tab-content active space-y-8">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <!-- Action Header Card -->
+                <div class="md:col-span-3 tactical-card p-6 rounded-3xl border-l-4 border-l-tactical-neon">
+                    <span class="text-xs text-tactical-neon font-black uppercase tracking-wider">Phase 1: Web
+                        Infrastructure</span>
+                    <h2 class="text-2xl md:text-3xl font-black mt-1">تأسيس البنية الرقمية للموقع وتهيئة محركات البحث
+                        (SEO)</h2>
+                    <p class="text-sm text-slate-400 mt-2">خارطة فنية متكاملة لبناء منصة الويب الخاصة بنا كأداة تسويقية
+                        تضمن استقطاب حركة مرور مجانية مستهدفة عبر جوجل.</p>
+                </div>
+
+                <!-- Column 1: Platform Setup -->
+                <div class="tactical-card p-6 rounded-2xl space-y-4">
+                    <div class="flex items-center gap-3">
+                        <div
+                            class="w-10 h-10 rounded-xl bg-tactical-neon/10 flex items-center justify-center text-tactical-neon">
+                            🌐</div>
+                        <h3 class="text-lg font-bold text-white">الاستضافة وتجهيز المنصة</h3>
+                    </div>
+                    <ul class="space-y-3 text-xs text-slate-400">
+                        <li class="flex items-start gap-2">
+                            <span class="text-tactical-neon font-bold">✓</span>
+                            <span><strong>شراء دومين مناسب:</strong> اسم يعكس الثقة ويسهل تذكره بالرياض.</span>
+                        </li>
+                        <li class="flex items-start gap-2">
+                            <span class="text-tactical-neon font-bold">✓</span>
+                            <span><strong>إنشاء موقع ووردبريس:</strong> الخيار الأسرع والأفضل للتوسع وإدارة المحتوى
+                                والتحكم بالتهيئة.</span>
+                        </li>
+                        <li class="flex items-start gap-2">
+                            <span class="text-tactical-neon font-bold">✓</span>
+                            <span><strong>واجهة متناسقة مع النيتش:</strong> تصميم مريح بصرياً ومقنع يبرز دقة
+                                النظافة.</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Column 2: Architecture & Service Pages -->
+                <div class="tactical-card p-6 rounded-2xl space-y-4">
+                    <div class="flex items-center gap-3">
+                        <div
+                            class="w-10 h-10 rounded-xl bg-tactical-cyan/10 flex items-center justify-center text-tactical-cyan">
+                            📋</div>
+                        <h3 class="text-lg font-bold text-white">هيكلية الصفحات والخدمات</h3>
+                    </div>
+                    <ul class="space-y-3 text-xs text-slate-400">
+                        <li class="flex items-start gap-2">
+                            <span class="text-tactical-cyan font-bold">●</span>
+                            <span><strong>صفحات الهوية والسياسة:</strong> الرئيسية، من نحن، اتصل بنا، سياسة
+                                الخصوصية.</span>
+                        </li>
+                        <li class="flex items-start gap-2">
+                            <span class="text-tactical-cyan font-bold">●</span>
+                            <span><strong>صفحات الخدمات الفردية:</strong> تنظيف الكنب والأثاث، تنظيف السجاد، تنظيف
+                                الموكيت، تنظيف المراتب.</span>
+                        </li>
+                        <li class="flex items-start gap-2">
+                            <span class="text-tactical-cyan font-bold">●</span>
+                            <span><strong>صفحات المناطق المستهدفة:</strong> صفحات فرعية مخصصة لأحياء الرياض لضمان
+                                السيطرة المحلية.</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Column 3: Analytical Integrations -->
+                <div class="tactical-card p-6 rounded-2xl space-y-4">
+                    <div class="flex items-center gap-3">
+                        <div
+                            class="w-10 h-10 rounded-xl bg-tactical-amber/10 flex items-center justify-center text-tactical-amber">
+                            ⚙️</div>
+                        <h3 class="text-lg font-bold text-white">الأدوات والربط التقني للتحليل</h3>
+                    </div>
+                    <ul class="space-y-3 text-xs text-slate-400">
+                        <li class="flex items-start gap-2">
+                            <span class="text-tactical-amber font-bold">▶</span>
+                            <span><strong>جوجل كونسول (Search Console):</strong> مراقبة ظهور الكلمات المفتاحية
+                                والأرشفة.</span>
+                        </li>
+                        <li class="flex items-start gap-2">
+                            <span class="text-tactical-amber font-bold">▶</span>
+                            <span><strong>جوجل أنالتكس (GA4):</strong> تعقب سلوك الزوار لمعرفة نسب الإحالة
+                                والتحويل.</span>
+                        </li>
+                        <li class="flex items-start gap-2">
+                            <span class="text-tactical-amber font-bold">▶</span>
+                            <span><strong>جوجل تاج مانجر (GTM):</strong> لإدارة مرنة للأكواد وتحليل ضغط الأزرار
+                                والتحويل.</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- On-Page SEO details -->
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <div class="tactical-card p-6 rounded-2xl space-y-4">
+                    <h3 class="text-lg font-bold text-white flex items-center gap-2">
+                        <span class="text-tactical-neon">🔍</span> تهيئة العوامل الداخلية للموقع (On-Page SEO)
+                    </h3>
+                    <p class="text-xs text-slate-400">نعمل بدقة على توجيه روبوتات البحث وتسهيل قراءة خدماتنا:</p>
+                    <div class="space-y-3 text-xs text-slate-300">
+                        <div class="p-3 bg-tactical-950 rounded-lg border border-tactical-800">
+                            <strong>1. الكلمات المفتاحية الخدمية والتجارية:</strong> بناء قائمة مستهدفة بالرياض وتوزيعها
+                            في العناوين (H1, H2, H3) بطريقة انسيابية.
+                        </div>
+                        <div class="p-3 bg-tactical-950 rounded-lg border border-tactical-800">
+                            <strong>2. صياغة البيانات الوصفية بدقة:</strong> تحسين عناوين الصفحات (Page Titles) والأوصاف
+                            الوصفية (Meta Descriptions) بعبارات تحفز على النقر.
+                        </div>
+                        <div class="p-3 bg-tactical-950 rounded-lg border border-tactical-800">
+                            <strong>3. خطة الترابط الداخلي (Internal Linking):</strong> بناء شبكة ربط ذكية بين صفحات
+                            الخدمات والصفحة الرئيسية والمدونة لتمرير قوة الأرشفة.
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Local & Performance SEO -->
+                <div class="tactical-card p-6 rounded-2xl space-y-4 border-amber-hover">
+                    <h3 class="text-lg font-bold text-white flex items-center gap-2">
+                        <span class="text-tactical-amber">📍</span> محركات البحث المحلية والسرعة الاستجابة
+                    </h3>
+                    <p class="text-xs text-slate-400">التواجد القريب جغرافياً وضمان تحميل فوري للموقع على الهواتف:</p>
+                    <div class="space-y-3 text-xs text-slate-300">
+                        <div class="p-3 bg-tactical-950 rounded-lg border border-tactical-800">
+                            <strong>إنشاء جوجل بيزنس بروفايل (Google Business Profile):</strong>
+                            <p class="text-slate-400 mt-1 text-[11px]">يتم تجهيز الملف وإدراج رقم جوال مباشر، صور حية
+                                لعمليات التنظيف، تحديد ساعات العمل وأحياء الرياض التي يغطيها الأسطول.</p>
+                        </div>
+                        <div class="p-3 bg-tactical-950 rounded-lg border border-tactical-800">
+                            <strong>التحسين الفائق لسرعة الموقع:</strong>
+                            <p class="text-slate-400 mt-1 text-[11px]">تخفيف الصور المرفوعة والاعتماد على الكاش وتحديث
+                                الأكواد لضمان ألا تضيع الميزانية الإعلانية بسبب بطء فتح الموقع.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- TAB 2: Media Buying & Campaign Planner -->
+        <section id="tab-media" class="tab-content space-y-8">
+            <div class="md:flex justify-between items-end mb-6 gap-4">
+                <div>
+                    <span class="text-tactical-amber font-bold text-xs uppercase tracking-widest">Media Buying
+                        Strategy</span>
+                    <h2 class="text-2xl md:text-3xl font-black mt-1">تخطيط الحملات الإعلانية المدفوعة وتوزيع الميزانية
+                    </h2>
+                </div>
+                <div class="bg-tactical-900 border border-tactical-800 px-4 py-2 rounded-xl mt-3 md:mt-0 text-left">
+                    <span class="text-[10px] text-slate-400 block">إجمالي الميزانية التجريبية المخططة</span>
+                    <span class="text-xl font-black text-tactical-neon">6,500 <span class="text-xs">ريال
+                            سعودي</span></span>
+                </div>
+            </div>
+
+            <!-- Platforms Allocation & Media Buying Calculator Simulator -->
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8">
+                <!-- Slider Simulator Card -->
+                <div class="lg:col-span-7 tactical-card p-6 rounded-3xl space-y-6">
+                    <div>
+                        <h3 class="text-lg font-black text-white">🎛️ محاكي التوزيع الرقمي وحساب النتائج المتوقعة</h3>
+                        <p class="text-xs text-slate-400 mt-1">قم بتحريك أشرطة التمرير لمحاكاة إعادة توجيه الميزانية
+                            والحساب التلقائي للعملاء الجدد بناءً على مؤشرات سوق الرياض الفعلية.</p>
+                    </div>
+
+                    <!-- Simulator Controls -->
+                    <div class="space-y-4">
+                        <div>
+                            <div class="flex justify-between text-xs font-bold mb-1">
+                                <span class="text-slate-300">ميزانية إعلانات جوجل (Google Search)</span>
+                                <span class="text-tactical-cyan"><span id="val-google">2000</span> ر.س</span>
+                            </div>
+                            <input id="slider-google" type="range" min="500" max="5000" step="100" value="2000"
+                                oninput="calculateSimulator()"
+                                class="w-full accent-tactical-cyan bg-tactical-950 h-2 rounded-lg appearance-none cursor-pointer">
+                        </div>
+                        <div>
+                            <div class="flex justify-between text-xs font-bold mb-1">
+                                <span class="text-slate-300">ميزانية سناب شات (Snapchat Story)</span>
+                                <span class="text-yellow-400"><span id="val-snap">1500</span> ر.س</span>
+                            </div>
+                            <input id="slider-snap" type="range" min="500" max="5000" step="100" value="1500"
+                                oninput="calculateSimulator()"
+                                class="w-full accent-yellow-400 bg-tactical-950 h-2 rounded-lg appearance-none cursor-pointer">
+                        </div>
+                        <div>
+                            <div class="flex justify-between text-xs font-bold mb-1">
+                                <span class="text-slate-300">ميزانية تيك توك (TikTok UGC Content)</span>
+                                <span class="text-pink-400"><span id="val-tiktok">1500</span> ر.س</span>
+                            </div>
+                            <input id="slider-tiktok" type="range" min="500" max="5000" step="100" value="1500"
+                                oninput="calculateSimulator()"
+                                class="w-full accent-pink-400 bg-tactical-950 h-2 rounded-lg appearance-none cursor-pointer">
+                        </div>
+                        <div>
+                            <div class="flex justify-between text-xs font-bold mb-1">
+                                <span class="text-slate-300">ميزانية فيسبوك وانستغرام (Meta Lead Ads)</span>
+                                <span class="text-tactical-neon"><span id="val-meta">1500</span> ر.س</span>
+                            </div>
+                            <input id="slider-meta" type="range" min="500" max="5000" step="100" value="1500"
+                                oninput="calculateSimulator()"
+                                class="w-full accent-tactical-neon bg-tactical-950 h-2 rounded-lg appearance-none cursor-pointer">
+                        </div>
+                    </div>
+
+                    <!-- Simulator Results -->
+                    <div
+                        class="grid grid-cols-3 gap-3 p-4 bg-tactical-950 rounded-2xl border border-tactical-800 text-center">
+                        <div>
+                            <span class="text-[10px] text-slate-400 block">إجمالي الوصول المتوقع</span>
+                            <span id="res-reach" class="text-lg font-black text-white">265,000</span>
+                        </div>
+                        <div>
+                            <span class="text-[10px] text-slate-400 block">نقرات وزوار مهتمين</span>
+                            <span id="res-clicks" class="text-lg font-black text-tactical-cyan">3,980</span>
+                        </div>
+                        <div>
+                            <span class="text-[10px] text-slate-400 block">حجوزات / عملاء محتملين</span>
+                            <span id="res-leads" class="text-lg font-black text-tactical-neon">225</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Budget Breakdown text notes -->
+                <div class="lg:col-span-5 flex flex-col justify-between gap-4">
+                    <!-- Google Ad details -->
+                    <div class="tactical-card p-5 rounded-2xl space-y-2 border-l-2 border-tactical-cyan">
+                        <div class="flex justify-between items-center">
+                            <span class="text-xs font-bold text-white flex items-center gap-1.5">
+                                <span class="w-2.5 h-2.5 rounded-full bg-tactical-cyan"></span>
+                                Google Ads Campaign (2000 ريال)
+                            </span>
+                        </div>
+                        <p class="text-xs text-slate-400">استهداف مباشر وحصاد النية الشرائية العالية بالرياض عبر الكلمات
+                            الدلالية:</p>
+                        <div class="flex flex-wrap gap-1.5 text-[10px] font-mono mt-1">
+                            <span class="bg-tactical-950 px-2 py-0.5 rounded border border-tactical-800">شركة تنظيف
+                                بالرياض</span>
+                            <span class="bg-tactical-950 px-2 py-0.5 rounded border border-tactical-800">تنظيف فلل
+                                بالرياض</span>
+                            <span class="bg-tactical-950 px-2 py-0.5 rounded border border-tactical-800">تنظيف منازل
+                                بالرياض</span>
+                        </div>
+                    </div>
+
+                    <!-- Meta & TikTok details -->
+                    <div class="tactical-card p-5 rounded-2xl space-y-2 border-l-2 border-tactical-neon">
+                        <span class="text-xs font-bold text-white flex items-center gap-1.5">
+                            <span class="w-2.5 h-2.5 rounded-full bg-tactical-neon"></span>
+                            Meta & TikTok Campaign (3000 ريال)
+                        </span>
+                        <p class="text-xs text-slate-400">تقسيم الحملة على فيسبوك وانستغرام إلى 70% لجمع البيانات و 30%
+                            لإعادة الاستهداف. وتوجيه ميزانية تيك توك لتسويق محتوى ريلز وفيديوهات "قبل وبعد".</p>
+                    </div>
+
+                    <!-- Snapchat details -->
+                    <div class="tactical-card p-5 rounded-2xl space-y-2 border-l-2 border-yellow-400">
+                        <span class="text-xs font-bold text-white flex items-center gap-1.5">
+                            <span class="w-2.5 h-2.5 rounded-full bg-yellow-400"></span>
+                            Snapchat Story Ads (1500 ريال)
+                        </span>
+                        <p class="text-xs text-slate-400">إعلانات ستوري مع تصفية جغرافية قوية لأحياء الفلل والشمال
+                            بالرياض، للوصول السريع إلى العائلات وملاك الفلل والشاليهات.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- High Converting Winning Offers -->
+            <div class="space-y-4">
+                <h3 class="text-lg font-black text-white flex items-center gap-2">
+                    <span>🔥 العروض التسويقية الجذابة والمقنعة (Winning Offers)</span>
+                </h3>
+                <div class="grid grid-cols-1 md:grid-cols-5 gap-4">
+                    <div class="tactical-card p-4 rounded-xl text-center hover:border-tactical-neon transition-all">
+                        <span class="text-2xl block mb-2">🎁</span>
+                        <h4 class="text-xs font-bold text-white">العرض الأول</h4>
+                        <p class="text-[11px] text-slate-400 mt-1">خصم 30% مخصص بالكامل لأول زيارة تجريبية لراحة العميل.
+                        </p>
+                    </div>
+                    <div class="tactical-card p-4 rounded-xl text-center hover:border-tactical-neon transition-all">
+                        <span class="text-2xl block mb-2">🏠</span>
+                        <h4 class="text-xs font-bold text-white">العرض الثاني</h4>
+                        <p class="text-[11px] text-slate-400 mt-1">تنظيف كامل غرف المنزل يمنحك تنظيف غرفة أخرى مجاناً.
+                        </p>
+                    </div>
+                    <div class="tactical-card p-4 rounded-xl text-center hover:border-tactical-neon transition-all">
+                        <span class="text-2xl block mb-2">💎</span>
+                        <h4 class="text-xs font-bold text-white">العرض الثالث</h4>
+                        <p class="text-[11px] text-slate-400 mt-1">خصم 20% فوري عند حجز خدمتين معاً بالزيارة.</p>
+                    </div>
+                    <div class="tactical-card p-4 rounded-xl text-center hover:border-tactical-neon transition-all">
+                        <span class="text-2xl block mb-2">📆</span>
+                        <h4 class="text-xs font-bold text-white">العرض الرابع</h4>
+                        <p class="text-[11px] text-slate-400 mt-1">اشتراك دوري متكامل ومميز يبدأ من 299 ريالاً شهرياً.
+                        </p>
+                    </div>
+                    <div class="tactical-card p-4 rounded-xl text-center hover:border-tactical-neon transition-all">
+                        <span class="text-2xl block mb-2">🤝</span>
+                        <h4 class="text-xs font-bold text-white">العرض الخامس</h4>
+                        <p class="text-[11px] text-slate-400 mt-1">برنامج دعوة الأصدقاء: خصم 50 ر.س لك ولصديقك.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Marketing Funnel -->
+            <div class="tactical-card p-6 rounded-3xl">
+                <h3 class="text-lg font-black text-white mb-4">🌪️ هيكلة قمع المبيعات (Marketing Funnel Setup)</h3>
+                <div class="grid grid-cols-1 md:grid-cols-4 gap-4">
+                    <div class="p-4 rounded-2xl bg-tactical-950 border border-tactical-800">
+                        <span class="text-[10px] text-tactical-neon font-black font-mono">STEP 01 - AWARENESS</span>
+                        <h4 class="text-sm font-bold text-white mt-1">مرحلة الوعي الكلي</h4>
+                        <p class="text-xs text-slate-400 mt-2">مقاطع "قبل وبعد" الصادمة وحالات إنقاذ الكنبات والمطابخ
+                            عبر ريلز وتيك توك.</p>
+                    </div>
+                    <div class="p-4 rounded-2xl bg-tactical-950 border border-tactical-800">
+                        <span class="text-[10px] text-tactical-cyan font-black font-mono">STEP 02 - CONSIDERATION</span>
+                        <h4 class="text-sm font-bold text-white mt-1">مرحلة التفكير والاهتمام</h4>
+                        <p class="text-xs text-slate-400 mt-2">تقييمات وتجارب العملاء الصادقة والمقارنات الشاملة لتوضيح
+                            الفارق الحقيقي.</p>
+                    </div>
+                    <div class="p-4 rounded-2xl bg-tactical-950 border border-tactical-800">
+                        <span class="text-[10px] text-tactical-amber font-black font-mono">STEP 03 - CONVERSION</span>
+                        <h4 class="text-sm font-bold text-white mt-1">مرحلة اتخاذ القرار</h4>
+                        <p class="text-xs text-slate-400 mt-2">عروض الخصم المباشرة لأول طلب مع حجز مباشر وسريع عبر
+                            الواتساب في دقائق.</p>
+                    </div>
+                    <div class="p-4 rounded-2xl bg-tactical-950 border border-tactical-800">
+                        <span class="text-[10px] text-slate-400 font-black font-mono">STEP 04 - RETENTION</span>
+                        <h4 class="text-sm font-bold text-white mt-1">مرحلة الاستبقاء</h4>
+                        <p class="text-xs text-slate-400 mt-2">العروض الدورية والموسمية وباقات الاشتراكات الشهرية لضمان
+                            ولائهم الدائم.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- TAB 3: Social Media Landscape & Competitive Analysis -->
+        <section id="tab-social" class="tab-content space-y-8">
+            <!-- Market Gap & SWOT Analysis -->
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8">
+
+                <!-- Competitor Analysis & Gaps -->
+                <div class="lg:col-span-6 space-y-6">
+                    <div class="tactical-card p-6 rounded-3xl space-y-4">
+                        <span class="text-xs text-tactical-neon font-black block">Competitive Benchmarking</span>
+                        <h2 class="text-2xl font-black text-white">دراسة الفجوة وتحليل المنافسين بالرياض</h2>
+
+                        <div class="space-y-3">
+                            <div class="p-3 bg-tactical-950 rounded-xl border border-tactical-800">
+                                <div class="flex justify-between items-center">
+                                    <span class="text-xs font-bold text-white">Clean Life</span>
+                                    <span
+                                        class="text-[9px] text-tactical-neon bg-tactical-neon/10 px-2 py-0.5 rounded-full">حضور
+                                        قوي</span>
+                                </div>
+                                <p class="text-xs text-slate-400 mt-1"><strong>القوة:</strong> شخصية تواصل واضحة،
+                                    فيديوهات انتشار ممتازة. <strong>الضعف:</strong> اعتمادهم الكامل والمفرط على وجه
+                                    البراند.</p>
+                            </div>
+                            <div class="p-3 bg-tactical-950 rounded-xl border border-tactical-800">
+                                <div class="flex justify-between items-center">
+                                    <span class="text-xs font-bold text-white">Verzasca</span>
+                                    <span
+                                        class="text-[9px] text-tactical-cyan bg-tactical-cyan/10 px-2 py-0.5 rounded-full">جماليات
+                                        بصرية</span>
+                                </div>
+                                <p class="text-xs text-slate-400 mt-1"><strong>القوة:</strong> هوية بصرية غاية في
+                                    الاحترافية. <strong>الضعف:</strong> التركيز على المنشورات البيعية الصريحة والمملة.
+                                </p>
+                            </div>
+                            <div class="p-3 bg-tactical-950 rounded-xl border border-tactical-800">
+                                <div class="flex justify-between items-center">
+                                    <span class="text-xs font-bold text-white">Uniclean</span>
+                                    <span
+                                        class="text-[9px] text-tactical-amber bg-tactical-amber/10 px-2 py-0.5 rounded-full">اسم
+                                        معروف</span>
+                                </div>
+                                <p class="text-xs text-slate-400 mt-1"><strong>القوة:</strong> موثوقية عالية وتنوع
+                                    بالخدمات. <strong>الضعف:</strong> إنتاج وتصميم محتوى تقليدي مكرر.</p>
+                            </div>
+                            <div class="p-3 bg-tactical-950 rounded-xl border border-tactical-800">
+                                <div class="flex justify-between items-center">
+                                    <span class="text-xs font-bold text-white">WeClean</span>
+                                    <span
+                                        class="text-[9px] text-slate-400 bg-slate-400/10 px-2 py-0.5 rounded-full">مشاريع
+                                        كبرى</span>
+                                </div>
+                                <p class="text-xs text-slate-400 mt-1"><strong>القوة:</strong> صورة مؤسسية متزنة
+                                    للمشاريع. <strong>الضعف:</strong> تفاعل اجتماعي وجاذبية أقل للجمهور اليومي.</p>
+                            </div>
+                        </div>
+
+                        <div class="p-4 bg-tactical-neon/10 border border-tactical-neon/20 rounded-xl">
+                            <h4 class="text-xs font-black text-tactical-neon uppercase mb-1">💡 الفجوة والفرصة الذهبية
+                                بالسوق (Market Gap)</h4>
+                            <p class="text-xs text-slate-300 leading-relaxed">
+                                يقتصر المنافسون على ترويج العروض، وصور "قبل وبعد" التقليدية لآلات غسيل صامتة. **فجوتنا
+                                الرابحة:** دمج راحة البال، وتثقيف العائلات بنصائح، وسرد قصص إنقاذ الفرش بأسلوب قصصي
+                                تفاعلي وبشرة حية!
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Extended SWOT Analysis -->
+                <div class="lg:col-span-6 space-y-4">
+                    <div class="tactical-card p-6 rounded-3xl space-y-4">
+                        <span class="text-xs text-tactical-amber font-black block">Strategic Audit</span>
+                        <h2 class="text-2xl font-black text-white">تحليل SWOT الشامل للبراند</h2>
+
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                            <!-- S -->
+                            <div
+                                class="p-4 rounded-xl bg-tactical-neon/5 border border-tactical-neon/20 hover:bg-tactical-neon/10 transition-all">
+                                <span class="text-xs font-black text-tactical-neon uppercase">Strengths - القوة</span>
+                                <ul class="text-[11px] text-slate-300 mt-2 space-y-1.5 list-disc list-inside">
+                                    <li>خدمة متنقلة مميزة وسريعة.</li>
+                                    <li>مفهوم تسويقي مبتكر (Emergency).</li>
+                                    <li>السيارة تعمل كلوحة إعلانية متحركة.</li>
+                                </ul>
+                            </div>
+                            <!-- W -->
+                            <div
+                                class="p-4 rounded-xl bg-red-500/5 border border-red-500/20 hover:bg-red-500/10 transition-all">
+                                <span class="text-xs font-black text-red-400 uppercase">Weaknesses - الضعف</span>
+                                <ul class="text-[11px] text-slate-300 mt-2 space-y-1.5 list-disc list-inside">
+                                    <li>براند ناشئ بالكامل بلا سمعة سابقة.</li>
+                                    <li>قلة تقييمات وتجارب العملاء الحية.</li>
+                                    <li>الاعتماد المكثف على الميزانية الرقمية.</li>
+                                </ul>
+                            </div>
+                            <!-- O -->
+                            <div
+                                class="p-4 rounded-xl bg-tactical-cyan/5 border border-tactical-cyan/20 hover:bg-tactical-cyan/10 transition-all">
+                                <span class="text-xs font-black text-tactical-cyan uppercase">Opportunities -
+                                    الفرص</span>
+                                <ul class="text-[11px] text-slate-300 mt-2 space-y-1.5 list-disc list-inside">
+                                    <li>طلب مرتفع للغاية للتنظيف الدوري بالرياض.</li>
+                                    <li>استغلال ريلز وتيك توك للوصول المجاني.</li>
+                                    <li>تعاقدات دورية مع كافيهات ومطاعم.</li>
+                                </ul>
+                            </div>
+                            <!-- T -->
+                            <div
+                                class="p-4 rounded-xl bg-tactical-amber/5 border border-tactical-amber/20 hover:bg-tactical-amber/10 transition-all">
+                                <span class="text-xs font-black text-tactical-amber uppercase">Threats -
+                                    التهديدات</span>
+                                <ul class="text-[11px] text-slate-300 mt-2 space-y-1.5 list-disc list-inside">
+                                    <li>حروب أسعار وخصومات مبالغة.</li>
+                                    <li>سهولة استنساخ المنافسين للأفكار.</li>
+                                    <li>ارتفاع مطرد في كلفة الإعلانات بالرياض.</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Platform Strategy & Tone -->
+                    <div class="tactical-card p-6 rounded-3xl space-y-4">
+                        <h3 class="text-lg font-bold text-white">📡 المنصات المعتمدة ولهجة التواصل</h3>
+                        <div class="grid grid-cols-3 gap-2 text-center text-xs">
+                            <div class="p-2 bg-tactical-950 rounded-lg border border-tactical-800">
+                                <strong class="text-pink-400 block mb-1">Instagram</strong>
+                                <span class="text-[10px] text-slate-400">بناء الوعي، نشر الريلز الاحترافية وعرض
+                                    المحفظة.</span>
+                            </div>
+                            <div class="p-2 bg-tactical-950 rounded-lg border border-tactical-800">
+                                <strong class="text-white block mb-1">TikTok</strong>
+                                <span class="text-[10px] text-slate-400">الانتشار الفيروسي السريع، ومقاطع الفيديو
+                                    القصيرة الحية.</span>
+                            </div>
+                            <div class="p-2 bg-tactical-950 rounded-lg border border-tactical-800">
+                                <strong class="text-yellow-400 block mb-1">Snapchat</strong>
+                                <span class="text-[10px] text-slate-400">استهداف الأمهات وعروض خلف الكواليس
+                                    اليومية.</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Buyer Persona Showcase -->
+            <div class="space-y-4">
+                <h3 class="text-lg font-black text-white">👥 الفئات المستهدفة وتحليل سلوك المشترين (Buyer Personas)</h3>
+                <div class="grid grid-cols-1 md:grid-cols-5 gap-4">
+                    <div class="tactical-card p-5 rounded-2xl relative overflow-hidden group">
+                        <div
+                            class="absolute top-0 right-0 w-12 h-12 bg-tactical-neon/5 rounded-bl-full pointer-events-none">
+                        </div>
+                        <span class="text-xs font-mono text-tactical-neon block mb-1">PERSONA 01</span>
+                        <h4 class="font-bold text-white text-sm">ربة منزل سعودية</h4>
+                        <p class="text-[11px] text-slate-400 mt-2"><strong>العمر:</strong> 30 - 45 سنة.
+                            <br><strong>المشكلة:</strong> تتابع أعباء الأولاد ولا تملك الوقت للنظافة العميقة.
+                            <br><strong>المنصة المفضلة:</strong> Snapchat.</p>
+                    </div>
+                    <div class="tactical-card p-5 rounded-2xl relative overflow-hidden group">
+                        <div
+                            class="absolute top-0 right-0 w-12 h-12 bg-tactical-cyan/5 rounded-bl-full pointer-events-none">
+                        </div>
+                        <span class="text-xs font-mono text-tactical-cyan block mb-1">PERSONA 02</span>
+                        <h4 class="font-bold text-white text-sm">موظفة عاملة</h4>
+                        <p class="text-[11px] text-slate-400 mt-2"><strong>العمر:</strong> 25 - 40 سنة.
+                            <br><strong>الدافع:</strong> راحة البال التامة بعد العودة من عناء الدوام اليومي.
+                            <br><strong>المنصة المفضلة:</strong> Instagram.</p>
+                    </div>
+                    <div class="tactical-card p-5 rounded-2xl relative overflow-hidden group">
+                        <div
+                            class="absolute top-0 right-0 w-12 h-12 bg-tactical-amber/5 rounded-bl-full pointer-events-none">
+                        </div>
+                        <span class="text-xs font-mono text-tactical-amber block mb-1">PERSONA 03</span>
+                        <h4 class="font-bold text-white text-sm">مالك فيلا بالرياض</h4>
+                        <p class="text-[11px] text-slate-400 mt-2"><strong>العمر:</strong> 35 - 55 سنة.
+                            <br><strong>الدافع:</strong> المحافظة على رونق وفخامة الأثاث واستضافة الضيوف.
+                            <br><strong>المنصة المفضلة:</strong> Google.</p>
+                    </div>
+                    <div class="tactical-card p-5 rounded-2xl relative overflow-hidden group">
+                        <div
+                            class="absolute top-0 right-0 w-12 h-12 bg-purple-500/5 rounded-bl-full pointer-events-none">
+                        </div>
+                        <span class="text-xs font-mono text-purple-400 block mb-1">PERSONA 04</span>
+                        <h4 class="font-bold text-white text-sm">صاحب استراحة/شاليه</h4>
+                        <p class="text-[11px] text-slate-400 mt-2"><strong>العمر:</strong> 30 - 50 سنة.
+                            <br><strong>المشكلة:</strong> الاستخدام المستمر من المستأجرين ويتطلب تنظيف سريع فوري.
+                            <br><strong>المنصة:</strong> Snapchat.</p>
+                    </div>
+                    <div class="tactical-card p-5 rounded-2xl relative overflow-hidden group">
+                        <div class="absolute top-0 right-0 w-12 h-12 bg-pink-500/5 rounded-bl-full pointer-events-none">
+                        </div>
+                        <span class="text-xs font-mono text-pink-400 block mb-1">PERSONA 05</span>
+                        <h4 class="font-bold text-white text-sm">عريس جديد بالرياض</h4>
+                        <p class="text-[11px] text-slate-400 mt-2"><strong>الطلب:</strong> تنظيف شامل وتجهيز شقة الزوجية
+                            بالكامل (Move-In Cleaning). <br><strong>المنصة المفضلة:</strong> TikTok.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- TAB 4: Creative Emergency Response Concept -->
+        <section id="tab-creative" class="tab-content space-y-8">
+            <div class="tactical-card p-6 rounded-3xl border-l-4 border-l-tactical-amber relative overflow-hidden">
+                <div
+                    class="absolute -left-16 -bottom-16 w-48 h-48 bg-tactical-amber/5 rounded-full blur-3xl pointer-events-none">
+                </div>
+                <div class="flex flex-col md:flex-row justify-between items-start md:items-center gap-4">
+                    <div>
+                        <span
+                            class="px-3 py-1 bg-tactical-amber/10 border border-tactical-amber/30 text-tactical-amber text-xs font-bold rounded-lg uppercase">Concept:
+                            Emergency Response Team</span>
+                        <h2 class="text-2xl md:text-3xl font-black text-white mt-1">المفهوم الإبداعي: مركز طوارئ العناية
+                            بالمنزل</h2>
+                        <p class="text-sm text-slate-400 mt-2">نبرز علامتنا كـ "فريق التدخل السريع للإنقاذ من الكوارث
+                            المنزلية اليومية" باستخدام السرد التكتيكي المشوق.</p>
+                    </div>
+                    <button onclick="startEmergencySimulation()"
+                        class="bg-tactical-neon text-white font-black text-xs px-5 py-3 rounded-xl shadow-[0_0_15px_rgba(244,63,94,0.3)] hover:shadow-[0_0_25px_rgba(244,63,94,0.6)] hover:scale-105 transition-all">
+                        ⚙️ تشغيل محاكي مهمة الطوارئ التسويقية
+                    </button>
+                </div>
+            </div>
+
+            <!-- Emergency Simulation Step Panel -->
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-stretch">
+                <!-- Visual simulation screen -->
+                <div
+                    class="lg:col-span-5 tactical-card p-6 rounded-3xl flex flex-col justify-between min-h-[350px] relative overflow-hidden bg-[#070b12] border-tactical-cyan/20">
+                    <div class="flex justify-between items-center pb-4 border-b border-tactical-800">
+                        <div class="flex items-center gap-2">
+                            <span class="w-3 h-3 rounded-full bg-red-500 animate-ping"></span>
+                            <span class="text-xs font-mono font-bold text-red-400 tracking-wider">LIVE EMERGENCY
+                                FEED</span>
+                        </div>
+                        <span class="text-[10px] text-slate-500 font-mono" id="sim-timer">00:00:00</span>
+                    </div>
+
+                    <!-- Simulator Content Body dynamically changed via JS -->
+                    <div id="sim-content-body" class="my-auto py-6 text-center space-y-4">
+                        <div
+                            class="w-20 h-20 bg-tactical-amber/10 border border-tactical-amber/40 rounded-full flex items-center justify-center mx-auto text-3xl animate-bounce-slow">
+                            🚨</div>
+                        <h4 class="text-lg font-black text-white" id="sim-step-title">جاهز لاستلام بلاغ طارئ بالرياض
+                        </h4>
+                        <p class="text-xs text-slate-400 max-w-xs mx-auto" id="sim-step-desc">انقر على الأزرار المجاورة
+                            لمحاكاة رحلة الإعلان والمحتوى الإبداعي المنقذ للمنزل.</p>
+                    </div>
+
+                    <!-- Steps Dots -->
+                    <div class="flex justify-center gap-2 pt-4 border-t border-tactical-800">
+                        <span id="dot-1" class="w-2 h-2 rounded-full bg-slate-700 transition-all"></span>
+                        <span id="dot-2" class="w-2 h-2 rounded-full bg-slate-700 transition-all"></span>
+                        <span id="dot-3" class="w-2 h-2 rounded-full bg-slate-700 transition-all"></span>
+                        <span id="dot-4" class="w-2 h-2 rounded-full bg-slate-700 transition-all"></span>
+                    </div>
+                </div>
+
+                <!-- Step Descriptions -->
+                <div class="lg:col-span-7 flex flex-col justify-between gap-4">
+                    <!-- Step 1 Trigger -->
+                    <div onclick="setSimStep(1)"
+                        class="tactical-card p-4 rounded-2xl cursor-pointer hover:border-tactical-neon transition-all"
+                        id="sim-card-1">
+                        <div class="flex justify-between items-start">
+                            <div>
+                                <span class="text-[10px] text-tactical-neon font-bold font-mono">PHASE 01: THE
+                                    REVELATION</span>
+                                <h4 class="text-sm font-bold text-white mt-0.5">1. وصول البلاغ الحقيقي (الورطة اليومية)
+                                </h4>
+                                <p class="text-xs text-slate-400 mt-1">فيديو يبدأ ببقعة قهوة فتاكة تسقط على كنب فاخر قبل
+                                    عزومة بساعتين، تواصل سريع ومكالمة تسويقية تكتيكية.</p>
+                            </div>
+                            <span
+                                class="text-xs px-2.5 py-1 rounded bg-tactical-neon/10 text-tactical-neon border border-tactical-neon/30">محاكاة
+                                البلاغ</span>
+                        </div>
+                    </div>
+
+                    <!-- Step 2 Trigger -->
+                    <div onclick="setSimStep(2)"
+                        class="tactical-card p-4 rounded-2xl cursor-pointer hover:border-tactical-amber transition-all"
+                        id="sim-card-2">
+                        <div class="flex justify-between items-start">
+                            <div>
+                                <span class="text-[10px] text-tactical-amber font-bold font-mono">PHASE 02:
+                                    MOBILIZATION</span>
+                                <h4 class="text-sm font-bold text-white mt-0.5">2. تجهيز العتاد الفني والمهمات</h4>
+                                <p class="text-xs text-slate-400 mt-1">تجهيز فوري للسيارة المجهزة بمكائن استخراج البقع
+                                    الدقيقة الأحدث وفريق العمل مرتدي الزي الرسمي التكتيكي الموحد.</p>
+                            </div>
+                            <span
+                                class="text-xs px-2.5 py-1 rounded bg-tactical-amber/10 text-tactical-amber border border-tactical-amber/30">محاكاة
+                                التجهيز</span>
+                        </div>
+                    </div>
+
+                    <!-- Step 3 Trigger -->
+                    <div onclick="setSimStep(3)"
+                        class="tactical-card p-4 rounded-2xl cursor-pointer hover:border-tactical-cyan transition-all"
+                        id="sim-card-3">
+                        <div class="flex justify-between items-start">
+                            <div>
+                                <span class="text-[10px] text-tactical-cyan font-bold font-mono">PHASE 03: THE
+                                    INTERVENTION</span>
+                                <h4 class="text-sm font-bold text-white mt-0.5">3. انطلاق الأسطول وبدء التطهير</h4>
+                                <p class="text-xs text-slate-400 mt-1">السيارة تتنقل عبر شوارع الرياض متوجهة نحو موقع
+                                    البلاغ بشكل سينمائي وتوثيق مباشر لعمليات الغسيل بمعدات مجهرية.</p>
+                            </div>
+                            <span
+                                class="text-xs px-2.5 py-1 rounded bg-tactical-cyan/10 text-tactical-cyan border border-tactical-cyan/30">محاكاة
+                                الانطلاق</span>
+                        </div>
+                    </div>
+
+                    <!-- Step 4 Trigger -->
+                    <div onclick="setSimStep(4)"
+                        class="tactical-card p-4 rounded-2xl cursor-pointer hover:border-white transition-all"
+                        id="sim-card-4">
+                        <div class="flex justify-between items-start">
+                            <div>
+                                <span class="text-[10px] text-white font-bold font-mono">PHASE 04: MISSION
+                                    ACCOMPLISHED</span>
+                                <h4 class="text-sm font-bold text-white mt-0.5">4. إعلان نجاح المهمة واستلام الضمان</h4>
+                                <p class="text-xs text-slate-400 mt-1">تفتيت بقع الكنب بنسبة 100%، وجفاف تام فوري، مع
+                                    إثارة الابتسامة على وجه رية المنزل واستلام بطاقة الضمان الذهبي.</p>
+                            </div>
+                            <span class="text-xs px-2.5 py-1 rounded bg-white/10 text-white border border-white/20">رؤية
+                                النجاح</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Content Pillars & Angles -->
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <!-- Content Pillars -->
+                <div class="tactical-card p-6 rounded-2xl space-y-4">
+                    <h3 class="text-lg font-bold text-white">📋 ركائز المحتوى الأساسية (Content Pillars)</h3>
+                    <div class="space-y-3 text-xs text-slate-300">
+                        <div class="p-3 bg-tactical-950 rounded-lg border border-tactical-800">
+                            <strong>1. حالات الطوارئ اليومية (Emergency Cases):</strong> توثيق اللحظات الطارئة والمواقف
+                            الواقعية التي تتطلب إنقاذاً عاجلاً.
+                        </div>
+                        <div class="p-3 bg-tactical-950 rounded-lg border border-tactical-800">
+                            <strong>2. نصائح الوقاية (Prevention Tips):</strong> كيف يمكن للأمهات حماية الكنب والمراتب
+                            بطرق ذكية قبل وصول فريقنا.
+                        </div>
+                        <div class="p-3 bg-tactical-950 rounded-lg border border-tactical-800">
+                            <strong>3. قصص الإنقاذ الحقيقية (Rescue Stories):</strong> سرد درامي مشوق لإنقاذ صالونات
+                            مجالس فاخرة تعرضت لأبشع البقع قبل المناسبات الكبرى.
+                        </div>
+                        <div class="p-3 bg-tactical-950 rounded-lg border border-tactical-800">
+                            <strong>4. التفاعل والمشاركة (Engagement 10%):</strong> إشراك الجمهور بسؤالهم: "قيّم خطورة
+                            بقعة هذه الكنبة من 1 إلى 10؟" لرفع التفاعل.
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Creative Angles -->
+                <div class="tactical-card p-6 rounded-2xl space-y-4 border-amber-hover">
+                    <h3 class="text-lg font-bold text-white">🎬 الزوايا الإبداعية للحملة (Creative Angles)</h3>
+                    <div class="space-y-3 text-xs text-slate-300">
+                        <div class="p-3 bg-tactical-950 rounded-lg border border-tactical-800">
+                            <strong>الزاوية الأولى:</strong> "البيت مو محتاج تعبك... محتاج فريقنا" (تخفيف الأعباء
+                            والتوتر عن الأمهات).
+                        </div>
+                        <div class="p-3 bg-tactical-950 rounded-lg border border-tactical-800">
+                            <strong>الزاوية الثانية:</strong> "ليش تدفع أكثر؟" (التشديد على ميزة السعر التنافسي الموفر
+                            مقابل الجودة العظمى).
+                        </div>
+                        <div class="p-3 bg-tactical-950 rounded-lg border border-tactical-800">
+                            <strong>الزاوية الثالثة:</strong> "طلبك خلال دقائق" (مخاطبة عجز السوق عن الاستجابة الفورية
+                            والرد السريع).
+                        </div>
+                        <div class="p-3 bg-tactical-950 rounded-lg border border-tactical-800">
+                            <strong>الزاوية الرابعة والخامسة:</strong> محتوى "المقارنات المروعة والصادمة قبل وبعد"،
+                            وتغطية تنظيف الفلل الحديثة الفخمة.
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- TAB 5: Roadmap, Step-by-Step Execution, Expansion -->
+        <section id="tab-roadmap" class="tab-content space-y-8">
+            <div class="tactical-card p-6 rounded-3xl">
+                <h2 class="text-2xl md:text-3xl font-black text-white text-center mb-10">🚀 خطوات الإطلاق والجدول الزمني
+                    لخطة العمل</h2>
+
+                <div class="relative border-r-2 border-tactical-neon/30 text-right pr-6 space-y-8 max-w-3xl mx-auto">
+                    <!-- Step 1 -->
+                    <div class="relative">
+                        <div
+                            class="absolute -right-[31px] top-1.5 w-4 h-4 rounded-full bg-tactical-neon ring-4 ring-tactical-950 shadow-[0_0_10px_#f43f5e]">
+                        </div>
+                        <span class="text-[10px] font-mono text-tactical-neon block">STEP 01</span>
+                        <h4 class="font-bold text-white mt-0.5">اعتماد اتجاه البراند (Brand Positioning)</h4>
+                        <p class="text-xs text-slate-400 mt-1">تأطير الصورة الذهنية كـ "فريق استجابة طوارئ فوري للعناية
+                            بالمنزل" وتثبيت ركائز الفكرة الإبداعية.</p>
+                    </div>
+                    <!-- Step 2 -->
+                    <div class="relative">
+                        <div
+                            class="absolute -right-[31px] top-1.5 w-4 h-4 rounded-full bg-tactical-neon ring-4 ring-tactical-950">
+                        </div>
+                        <span class="text-[10px] font-mono text-tactical-neon block">STEP 02</span>
+                        <h4 class="font-bold text-white mt-0.5">اختيار اسم البراند بشكل نهائي وتأمين الدومين</h4>
+                        <p class="text-xs text-slate-400 mt-1">تصفيات الأسماء المقترحة (نقاء، رونق، رتّب) واعتماد
+                            الدومين الفني الخاص بالموقع.</p>
+                    </div>
+                    <!-- Step 3 -->
+                    <div class="relative">
+                        <div
+                            class="absolute -right-[31px] top-1.5 w-4 h-4 rounded-full bg-tactical-amber ring-4 ring-tactical-950 shadow-[0_0_10px_#ff6b00]">
+                        </div>
+                        <span class="text-[10px] font-mono text-tactical-amber block">STEP 03</span>
+                        <h4 class="font-bold text-white mt-0.5">تصميم الهوية البصرية الكاملة (Visual Identity)</h4>
+                        <p class="text-xs text-slate-400 mt-1">بناء الشعار ولوحة الألوان ومطبوعات السيارات الفنية
+                            الميدانية وتصميم زي عمال الأسطول المتنقل.</p>
+                    </div>
+                    <!-- Step 4 -->
+                    <div class="relative">
+                        <div
+                            class="absolute -right-[31px] top-1.5 w-4 h-4 rounded-full bg-tactical-amber ring-4 ring-tactical-950">
+                        </div>
+                        <span class="text-[10px] font-mono text-tactical-amber block">STEP 04</span>
+                        <h4 class="font-bold text-white mt-0.5">إطلاق الحسابات وتهيئة الصفحات الرقمية للموقع</h4>
+                        <p class="text-xs text-slate-400 mt-1">بناء صفحات انستغرام وتيك توك، وربط التحليلات وتجهيز موقع
+                            ووردبريس لخدماتنا الأساسية.</p>
+                    </div>
+                    <!-- Step 5 -->
+                    <div class="relative">
+                        <div
+                            class="absolute -right-[31px] top-1.5 w-4 h-4 rounded-full bg-tactical-cyan ring-4 ring-tactical-950 shadow-[0_0_10px_#0ea5e9]">
+                        </div>
+                        <span class="text-[10px] font-mono text-tactical-cyan block">STEP 05</span>
+                        <h4 class="font-bold text-white mt-0.5">إعداد خطة المحتوى الشهرية وضخ الميزانية الترويجية</h4>
+                        <p class="text-xs text-slate-400 mt-1">بدء تصوير الفيديوهات الطارئة وكتابة محتوى الإعلانات وبدء
+                            اختبار إعلانات البحث والستوري.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Future Expansion Areas -->
+            <div class="tactical-card p-6 rounded-3xl border-l-4 border-l-tactical-cyan">
+                <span class="text-xs text-tactical-cyan font-black block">Scale & Growth Opportunities</span>
+                <h3 class="text-xl font-black text-white mt-1 mb-4">🔮 خطط وفرص التوسع المستقبلية للبراند (Expansion
+                    Paths)</h3>
+
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                    <div class="p-4 rounded-xl bg-tactical-950 border border-tactical-800">
+                        <span class="text-lg block mb-1">☕</span>
+                        <h4 class="font-bold text-white text-sm">العناية بالمطاعم والمقاهي بالرياض</h4>
+                        <p class="text-xs text-slate-400 mt-1">تنظيف دوري مخصص للبقع المنسكبة والمقاعد القماشية في
+                            المطاعم والمقاهي التي تخدم مئات الزوار يومياً لرفع تقييم النظافة لديهم.</p>
+                    </div>
+                    <div class="p-4 rounded-xl bg-tactical-950 border border-tactical-800">
+                        <span class="text-lg block mb-1">🏢</span>
+                        <h4 class="font-bold text-white text-sm">صيانة المحلات والمباني التجارية</h4>
+                        <p class="text-xs text-slate-400 mt-1">تقديم عقود سنوية صلبة ومنتظمة لتطهير وتنظيف واجهات
+                            المحلات، كنب المكاتب والشركات الناشئة لرفع طاقة العمل الإنتاجية.</p>
+                    </div>
+                    <div class="p-4 rounded-xl bg-tactical-950 border border-tactical-800">
+                        <span class="text-lg block mb-1">🕌</span>
+                        <h4 class="font-bold text-white text-sm">حلول تنظيف المساجد الشاملة</h4>
+                        <p class="text-xs text-slate-400 mt-1">خدمة مجتمعية وإمكانية حجز وتبرع فاعل لتطهير سجاد المساجد
+                            وإزالة الروائح باستخدام أحدث تقنيات التعقيم بالبخار الجاف.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Interactive Tactical Summary Footer -->
+    <footer class="mt-auto border-t border-tactical-800 bg-tactical-950 py-12 px-6 relative z-10 overflow-hidden">
+        <div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center gap-6">
+            <div class="space-y-2 text-right md:text-right">
+                <div class="flex items-center justify-center md:justify-start gap-2">
+                    <span class="w-2.5 h-2.5 rounded-full bg-tactical-neon shadow-[0_0_8px_#f43f5e]"></span>
+                    <span class="text-sm font-bold text-slate-200">الاستراتيجية التكتيكية لـ <span
+                            id="footer-brand-name">نقاء</span></span>
+                </div>
+                <p class="text-xs text-slate-400 max-w-lg leading-relaxed">
+                    تمت صياغة هذا المستند والاستراتيجية لضمان الهيمنة التنافسية على قطاع العناية بالمنزل المتنقل
+                    بالرياض. جميع الركائز وضعت لرفع الكفاءة التشغيلية والتسويقية للعلامة.
+                </p>
+            </div>
+
+            <!-- PINPOINT Agency Credentials with Official Logo Link -->
+            <a href="https://freeimage.host/i/CC2L16l" target="_blank"
+                class="tactical-card p-4 rounded-2xl border-tactical-neon/20 flex items-center gap-4 max-w-sm group transition-transform hover:scale-[1.02]">
+                <div>
+                    <span class="text-[9px] text-tactical-neon font-black tracking-wider uppercase block">PREPARED BY
+                        AGENCY</span>
+                    <h4 class="text-xl font-black text-white tracking-widest">PINPOINT<span
+                            class="text-tactical-neon">.</span></h4>
+                    <p class="text-[10px] text-slate-400 font-mono">GROWTH & DIGITAL ARCHITECTURE</p>
+                </div>
+                <div
+                    class="w-16 h-16 rounded-xl border border-tactical-neon/30 flex items-center justify-center relative overflow-hidden bg-black/60 shrink-0 p-1.5 shadow-[0_0_15px_rgba(244,63,94,0.15)]">
+                    <div
+                        class="absolute inset-0 bg-[conic-gradient(from_90deg_at_50%_50%,transparent_0%,rgba(244,63,94,0.25)_100%)] animate-radar-sweep pointer-events-none">
+                    </div>
+                    <img src="https://iili.io/CC2L16l.md.png" alt="PINPOINT Official Logo"
+                        class="w-full h-full object-contain relative z-10 filter transition-transform duration-300 group-hover:scale-110">
+                </div>
+            </a>
+        </div>
+
+        <div class="mt-8 pt-6 border-t border-tactical-800 text-center">
+            <p class="text-[10px] text-slate-500 font-mono tracking-wider uppercase">SYSTEM DESIGNED & SECURED BY
+                PINPOINT AGENCY © 2026</p>
+        </div>
+    </footer>
+
+    <!-- Interactive JavaScript Logic -->
+    <script>
+        // --- Ambient Cursor Glow Tracker ---
+        const ambientGlow = document.getElementById('ambient-glow');
+        document.addEventListener('mousemove', e => {
+            ambientGlow.style.setProperty('--x', `${e.clientX}px`);
+            ambientGlow.style.setProperty('--y', `${e.clientY}px`);
+        });
+
+        // --- Brand Name Dynamic Updater ---
+        function setBrandName(name) {
+            // Update UI across all brand name text fields dynamically
+            document.getElementById('current-brand-name').innerText = name;
+            document.getElementById('hero-brand-name').innerText = name;
+            document.getElementById('footer-brand-name').innerText = name;
+
+            // Highlight chosen name inside name selector widget
+            const buttons = document.querySelectorAll('#name-selector-group button');
+            buttons.forEach(btn => {
+                if (btn.innerText.includes(name)) {
+                    btn.className = "text-right px-3 py-1.5 text-xs rounded-lg bg-tactical-neon/15 border border-tactical-neon/50 text-tactical-neon font-bold transition-all";
+                } else {
+                    btn.className = "text-right px-3 py-1.5 text-xs rounded-lg bg-tactical-800/50 hover:bg-tactical-neon/10 border border-tactical-700 hover:border-tactical-neon text-slate-300 transition-all";
+                }
+            });
+        }
+
+        // --- Tab Switcher ---
+        function switchTab(tabId) {
+            // Hide all tab contents
+            const contents = document.querySelectorAll('.tab-content');
+            contents.forEach(content => content.classList.remove('active'));
+
+            // Deactivate all tab buttons
+            const buttons = document.querySelectorAll('.tab-btn');
+            buttons.forEach(btn => btn.classList.remove('active'));
+
+            // Show current tab content & button
+            document.getElementById(tabId).classList.add('active');
+
+            // Find appropriate buttons by matching function text or switching class
+            event.currentTarget.classList.add('active');
+        }
+
+        // --- Media Buying Simulator ---
+        function calculateSimulator() {
+            const google = parseInt(document.getElementById('slider-google').value);
+            const snap = parseInt(document.getElementById('slider-snap').value);
+            const tiktok = parseInt(document.getElementById('slider-tiktok').value);
+            const meta = parseInt(document.getElementById('slider-meta').value);
+
+            // Update range value labels
+            document.getElementById('val-google').innerText = google;
+            document.getElementById('val-snap').innerText = snap;
+            document.getElementById('val-tiktok').innerText = tiktok;
+            document.getElementById('val-meta').innerText = meta;
+
+            // Calculate estimated figures using typical domestic KSA conversion rates
+            const totalBudget = google + snap + tiktok + meta;
+
+            // Estimates metrics mapping
+            const reach = Math.round((google * 20) + (snap * 50) + (tiktok * 60) + (meta * 40));
+            const clicks = Math.round((google * 1.5) + (snap * 0.45) + (tiktok * 0.55) + (meta * 0.8));
+            const leads = Math.round((google * 0.08) + (snap * 0.02) + (tiktok * 0.035) + (meta * 0.04));
+
+            // Populate calculations in UI
+            document.getElementById('res-reach').innerText = reach.toLocaleString();
+            document.getElementById('res-clicks').innerText = clicks.toLocaleString();
+            document.getElementById('res-leads').innerText = leads.toLocaleString();
+        }
+
+        // Initialize Simulator Calculations on load
+        window.addEventListener('load', () => {
+            calculateSimulator();
+        });
+
+        // --- Emergency Dispatch Simulation Panel ---
+        const stepsData = {
+            1: {
+                title: "⚠️ بقعة طارئة على صالون فاخر!",
+                desc: "الورطة: كوب قهوة يسقط على كنب بيج فاتح قبل عزومة العائلة بـ 3 ساعات بالرياض! استلام نداء الإنقاذ فوراً.",
+                emoji: "🔥",
+                colorClass: "border-tactical-neon"
+            },
+            2: {
+                title: "⚙️ تعبئة العتاد وفريق الإنقاذ",
+                desc: "تجهيز أسطولنا المتحرك بسيارات محملة بمواد تفتيت الدهون ومكائن سحب البقع المجهرية الدقيقة مع تشغيل الطوارئ.",
+                emoji: "🛠️",
+                colorClass: "border-tactical-amber"
+            },
+            3: {
+                title: "🚀 انطلاق فوري عبر شوارع الرياض",
+                desc: "تتبع GPS حي لانطلاق السيارة الفوري للوصول إلى العميل في أقل من 40 دقيقة وحل المشكلة من الجذور.",
+                emoji: "🚐",
+                colorClass: "border-tactical-cyan"
+            },
+            4: {
+                title: "🏆 نجاح العملية بنسبة 100%",
+                desc: "إزالة كاملة للبقعة الصعبة، تجفيف فوري، وتسليم بطاقة الضمان الذهبي لإرضاء العميل التام.",
+                emoji: "✨",
+                colorClass: "border-white"
+            }
+        };
+
+        function setSimStep(stepNum) {
+            const data = stepsData[stepNum];
+
+            // Highlight step selector cards
+            for (let i = 1; i <= 4; i++) {
+                const card = document.getElementById(`sim-card-${i}`);
+                if (i === stepNum) {
+                    card.style.borderColor = "rgba(244, 63, 94, 0.6)";
+                    card.style.backgroundColor = "rgba(244, 63, 94, 0.08)";
+                } else {
+                    card.style.borderColor = "rgba(244, 63, 94, 0.1)";
+                    card.style.backgroundColor = "rgba(11, 14, 26, 0.75)";
+                }
+            }
+
+            // Update Simulator Monitor screen
+            const monitor = document.getElementById('sim-content-body');
+            monitor.innerHTML = `
+                <div class="w-20 h-20 bg-tactical-neon/10 border border-tactical-neon/40 rounded-full flex items-center justify-center mx-auto text-3xl animate-pulse">
+                    ${data.emoji}
+                </div>
+                <h4 class="text-lg font-black text-white">${data.title}</h4>
+                <p class="text-xs text-slate-300 max-w-sm mx-auto leading-relaxed">${data.desc}</p>
+            `;
+
+            // Active dots update
+            for (let i = 1; i <= 4; i++) {
+                const dot = document.getElementById(`dot-${i}`);
+                if (i === stepNum) {
+                    dot.className = "w-3 h-3 rounded-full bg-tactical-neon shadow-[0_0_8px_#f43f5e] transition-all";
+                } else {
+                    dot.className = "w-2 h-2 rounded-full bg-slate-700 transition-all";
+                }
+            }
+        }
+
+        // Automatic run simulation helper
+        let simInterval;
+        function startEmergencySimulation() {
+            if (simInterval) clearInterval(simInterval);
+            let step = 1;
+            setSimStep(step);
+
+            simInterval = setInterval(() => {
+                step = step < 4 ? step + 1 : 1;
+                setSimStep(step);
+            }, 3000); // changes every 3 seconds
+        }
+
+        // Simulated Clock inside dispatch screen
+        setInterval(() => {
+            const now = new Date();
+            const hours = String(now.getHours()).padStart(2, '0');
+            const minutes = String(now.getMinutes()).padStart(2, '0');
+            const seconds = String(now.getSeconds()).padStart(2, '0');
+            document.getElementById('sim-timer').innerText = `${hours}:${minutes}:${seconds}`;
+        }, 1000);
+    </script>
+</body>
+
+</html>
